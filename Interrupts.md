@@ -1,5 +1,5 @@
 # int 1 – alert
-Prints address of `RDI` to console. 
+Prints address of `RDI` to console.   
 `RDI`: Address of string to print to screen. 
 
 # int 2 – input
